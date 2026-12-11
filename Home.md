@@ -63,4 +63,4 @@ The first enabled run writes comparison.json as its baseline. The next enabled r
 
 Start with Overview, then use Per Source and Reconciliation to check which sheets and amounts were verified. In a compiled workbook, blue headers are canonical or metadata fields and pink headers retain extra source fields. Use Sumber File, Sumber Sheet and Baris Sumber to trace a value back to its original cell's row. Keterisian Kolom counts numeric zero as filled. Perbandingan Kandidat shows up to five examples per candidate pair where values differ or only the candidate is populated.
 
-For a failed or partially processed run, open Password Status and Warnings before using the totals. [Troubleshooting](../troubleshooting.md) · [Mapping policy](../mapping-policy.md)
+For a failed or partially processed run, open Password Status and Warnings before using the totals. [Troubleshooting](https://github.com/alifazharir/TabulaFuse/blob/main/docs/troubleshooting.md) · [Mapping policy](https://github.com/alifazharir/TabulaFuse/blob/main/docs/mapping-policy.md)
