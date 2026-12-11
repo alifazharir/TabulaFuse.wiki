@@ -1,4 +1,3 @@
-Welcome to the TabulaFuse wiki!
 # TabulaFuse Wiki: your first compilation
 
 ## 1. Run the demo
