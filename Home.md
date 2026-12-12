@@ -32,7 +32,7 @@ In config.py, each ROUTES entry contains a file pattern, a sheet pattern and a g
 
 Canonical column order comes from `schemas/<group>.yaml` or the configured template. TabulaFuse includes starter aliases in `schemas/aliases.yaml`. You can add or remove entries there to match the headers in your files.
 
-In TabulaFuse 0.2.1, the space before a unit in parentheses or square brackets is optional. Unit symbols are case-sensitive. See the [unit matching examples in the README](https://github.com/alifazharir/TabulaFuse/blob/main/README.md#case-sensitive-unit-symbols).
+In TabulaFuse 0.2.2, label text can differ in case. Spaces before a unit annotation and just inside its parentheses or square brackets are optional. Unit symbols remain case-sensitive. See the [unit matching examples in the README](https://github.com/alifazharir/TabulaFuse/blob/main/README.md#case-sensitive-unit-symbols).
 
 A header such as Claim-Paid-Amount can use the separator fallback when the canonical field is available. With both CLAIM PAID AMOUNT and Claim_Paid_Amount in one sheet, the former supplies the canonical amount and the latter is preserved as an extra.
 
