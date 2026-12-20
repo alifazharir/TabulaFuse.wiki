@@ -28,7 +28,9 @@ The input folder must exist. TabulaFuse searches its subfolders and creates a ne
 
 ## 3. Route sheets and match headers
 
-In config.py, each ROUTES entry contains a file pattern, a sheet pattern and a group. For example, put `("monthly/*.xlsx", "Claims", "primary")` before broader rules to send the Claims sheets under monthly to the primary group. The first matching rule wins. Configure routing for each sheet you intend to process.
+By default, TabulaFuse 0.3.0 combines all eligible worksheets into `Compiled_primary.xlsx`. File and sheet names can vary. Leave `ROUTES` empty for one output. If `GROUPS` is empty too, TabulaFuse uses `primary`.
+
+For separate workbooks, list the groups in `GROUPS` and add rules to `ROUTES` in `config.py`. Each rule takes a file pattern, a sheet pattern and a target group. The first matching rule wins. Set `DEFAULT_GROUP` to a selected group to include unmatched sheets there. See the [grouping examples in the README](https://github.com/alifazharir/TabulaFuse#optional-grouping).
 
 Canonical column order comes from `schemas/<group>.yaml` or the configured template. TabulaFuse includes starter aliases in `schemas/aliases.yaml`. You can add or remove entries there to match the headers in your files.
 
